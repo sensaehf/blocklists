@@ -1,3 +1,9 @@
+# 26.11.2026 - cert-is ip (2 of 6 provided ip's already in artex list below)
+216.22.17.215
+177.4.36.136
+52.128.244.138
+45.197.4.43
+# 26.11.2026 - artex-and-beyond list from Cisco Talos
 92.255.57.95
 38.38.174.152
 62.171.139.26
